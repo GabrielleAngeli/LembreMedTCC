@@ -1,0 +1,10 @@
+<resources>
+    //Frequency Registration
+    <string name="medication_registration_title">Cadastro de Medicação</string>
+    <string name="medication_frequency_label">Com que frequência este medicamento deve ser ingerido?</string>
+    <string name="medication_frequency_info">Defina os horários e dias em que este medicamento deve ser ingerido</string>
+    <string name="medication_frequency_alarm_label">Alarme(s)</string>
+    <string name="medication_frequency_add_alarm_button">Adicionar Alarme</string>
+    <string name="medication_frequency_empty_alarms_text">Nenhum alarme configurado</string>
+    <string name="medication_frequency_next_button">Próximo</string>
+</resources>

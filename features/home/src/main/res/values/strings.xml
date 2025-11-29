@@ -1,0 +1,8 @@
+<resources>
+    //Home
+    <string name="home_title_user_name">Olá, %1$s!</string>
+    <string name="home_title_button_add_watched">Adicionar Assistido</string>
+    <string name="home_title_icon_profile">Profile</string>
+    <string name="home_title_treatment">Tratamento</string>
+    <string name="home_drop_down_placeholder">Selecione um assistido</string>
+</resources>

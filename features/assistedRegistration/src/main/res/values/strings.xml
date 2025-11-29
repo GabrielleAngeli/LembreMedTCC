@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Screen Titles -->
+    <string name="screen_title_assisted_registration">Cadastro de Assistido</string>
+
+    <!-- Button Labels -->
+    <string name="button_back">Voltar</string>
+    <string name="button_register_assisted">Cadastrar Assistido</string>
+
+    <!-- Field Labels -->
+    <string name="label_assisted_name">Nome do Assistido</string>
+    <string name="label_email">Email</string>
+    <string name="label_create_password">Criar senha</string>
+    <string name="label_confirm_password">Confirmar senha</string>
+
+    <!-- Instructions -->
+    <string name="instruction_fill_data">Preencha os dados para criar um login para o assistido:</string>
+
+    <!-- Success Messages -->
+    <string name="success_assisted_registered">Assistido cadastrado com sucesso!</string>
+
+    <!-- Validation Messages -->
+    <string name="error_passwords_dont_match">As senhas não conferem</string>
+    <string name="error_fill_all_fields">Preencha todos os campos</string>
+
+    <!-- Error Messages -->
+    <string name="error_user_not_logged_in">Usuário não está logado</string>
+    <string name="error_register_assisted">Erro ao cadastrar assistido</string>
+    <string name="error_unknown">Erro desconhecido</string>
+    <string name="error_save_data">Erro ao salvar dados: %1$s</string>
+    <string name="error_register_assisted_details">Erro ao registrar usuário assistido: %1$s</string>
+</resources>

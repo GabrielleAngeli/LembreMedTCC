@@ -1,0 +1,28 @@
+<resources>
+
+    //Login
+    <string name="login_caregiver_button">Login do cuidador</string>
+    <string name="login_assisted_button">Login do assistido</string>
+    <string name="login_username_hint_assisted">Email</string>
+    <string name="login_username_hint">Username, email &amp; phone number</string>
+    <string name="login_password_hint">Digite sua senha</string>
+    <string name="login_forgot_password">Esqueceu sua senha?</string>
+    <string name="login_button">Login</string>
+
+    <!-- Register -->
+    <string name="register_title">Cadastro</string>
+    <string name="register_name_hint">Nome completo</string>
+    <string name="register_email_hint">E-mail</string>
+    <string name="register_password_hint">Senha</string>
+    <string name="register_confirm_password_hint">Confirmar senha</string>
+    <string name="register_button">Cadastrar</string>
+
+    <!-- Reset Password -->
+    <string name="reset_password_title">Recuperar Senha</string>
+    <string name="reset_password_message">Digite seu email para receber instruções de recuperação de senha</string>
+    <string name="reset_password_email_hint">E-mail</string>
+    <string name="reset_password_button">Enviar</string>
+    <string name="reset_password_cancel">Cancelar</string>
+    <string name="reset_password_success">Email de recuperação enviado! Verifique sua caixa de entrada.</string>
+
+</resources>

@@ -1,0 +1,41 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Sensitive files with API keys and secrets
+google-services.json
+app/google-services.json
+
+# Ignore build folders everywhere
+**/build/
+**/build-history/
+
+# Ignore specific build-related files in features
+features/**/build/
+features/**/*.hprof
+features/**/outputs/
+features/**/tmp/
+features/**/intermediates/
+features/**/generated/
+features/**/kspCaches/
+features/**/kotlin/
+features/**/build-history/
+
+# Android Studio
+.idea/
+*.iws
+*.ipr
+out/
+.idea_modules/

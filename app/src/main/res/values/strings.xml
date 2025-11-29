@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">LembreMed</string>
+
+    //Login
+    <string name="login_caregiver_button">Entre como um cuidador</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_title">Perfil</string>
+    <string name="profile_name_label">Nome</string>
+    <string name="profile_email_label">Email</string>
+    <string name="profile_password_label">Senha</string>
+    <string name="profile_account_type_label">Tipo de conta</string>
+
+    <!-- Edit Name -->
+    <string name="edit_name_title">Editar Nome</string>
+    <string name="edit_name_hint">Nome completo</string>
+    <string name="edit_name_success">Nome atualizado com sucesso</string>
+
+    <!-- Edit Email -->
+    <string name="edit_email_title">Editar Email</string>
+    <string name="edit_email_message">Por segurança, confirme sua senha atual</string>
+    <string name="edit_email_new_hint">Novo email</string>
+    <string name="edit_email_password_hint">Senha atual</string>
+    <string name="edit_email_success">Email de verificação enviado! Verifique sua caixa de entrada do novo email para confirmar a alteração.</string>
+
+    <!-- Edit Password -->
+    <string name="edit_password_title">Alterar Senha</string>
+    <string name="edit_password_current_hint">Senha atual</string>
+    <string name="edit_password_new_hint">Nova senha</string>
+    <string name="edit_password_confirm_hint">Confirmar nova senha</string>
+    <string name="edit_password_min_chars">Mínimo 6 caracteres</string>
+    <string name="edit_password_success">Senha atualizada com sucesso</string>
+
+    <!-- Common -->
+    <string name="cancel">Cancelar</string>
+    <string name="save">Salvar</string>
+    <string name="account_type_caregiver">Cuidador</string>
+    <string name="account_type_assisted">Assistido</string>
+</resources>
+
